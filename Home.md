@@ -1,8 +1,6 @@
 This GitHub repository accompanies the publication _Pilosof S, He Q, Tiedje KE, Ruybal-Pesántez S, Day KP, Pascual M. Competition for hosts modulates vast antigenic diversity to generate persistent strain structure in Plasmodium falciparum [Internet]. BioRxiv. 2018. doi:10.1101/406546_
 
-Make sure to read the paper before reading this Wiki. The analysis for this work is complex, with multiple steps that depend on each other. It is mostly performed using High Performance Computing, also known as "cluster" (we did is on UChicago's Midway) because it is computationally intensive. There is no way to do all of it on a local machine.
-
-The analysis is reproducible, though some adjustments for the specific local machine and HPC system will be necessary.
+You should read the paper before reading this Wiki. Though the analysis is perfectly reproducible, it is rather complex, with multiple steps that depend on each other. It is performed mainly using High Performance Computing, also known as "cluster" (we ran ours on University of Chicago's Midway), because it is computationally intensive. There is no way to do all of it on a local machine. Some adjustments for the specific local machine and HPC system will be necessary.
 
 Start by reading the [[General workflow pipeline|General workflow pipeline]]. Then you can read about each of the phases of the analysis, which are performed in the following order:
 
