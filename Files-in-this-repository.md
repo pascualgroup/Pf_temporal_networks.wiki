@@ -1,6 +1,6 @@
 This page describes what each file is used for
 
-|file |use|
+|File |Usage|
 |-|-|
 |build_parameter_files_plosbio.R |Build the parameter files used in the ABM|
 |Cutoff_pipeline_PLOS_biol_Midway.R |Analysis of cutoff values|
@@ -13,7 +13,7 @@ This page describes what each file is used for
 |get_data_Midway.R <td rowspan=2>Analyze the ABM output, including running Infomap.
 get_data_midway_plosbiol.sbatch|  |
 |Infomap.zip |The version of [Infomap](http://www.mapequation.org/) we used here.|
-|IRS_Ghana.csv||
+|IRS_Ghana_total_IRS.csv|Values for mosquito numbers used by the ABM to imitate the IRS intervention.|
 |job_file_ref.sbatch|A template to create sbatch files to run the ABM. called by function `generate_files` in `functions.R`|
 |mosquito_population_plosbiol_4.csv|Daily values for biting rate to use in seasonal scenarios. Produced with `White2011_mosquito_model_PLOS.nb`|
 |parameter_file_ref.py|A template file to create parameter files for the ABM. Called by several functions in `functions.R`|
