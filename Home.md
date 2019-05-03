@@ -18,17 +18,18 @@ Low, medium and high diversity, 3 scenarios each.
 4. [[Sensitivity analysis|Population structure in simulated data]]
 
 ## Seasonality
-High diversity, selection
+High diversity, selection scenario only
 1. Run ABM (50 runs)
 2. [[Select a threshold edge weights|Selection of a threshold (cutoff) for edge weights]]
 3. [[Obtain results for benchmark scenarios|Population structure in simulated data]]
 4. [[Sensitivity analysis|Population structure in simulated data]]
 
 ## Empirical data
+In this analysis we use a bio-informatic pipeline to cluster sequences into alleles. Details in the paper.
 
 # Data & Figures
 ## Simulated data
-We have put all the data that underlies the figures that are published in the paper and in the SI in a dedicated repository. These data were produced using the workflow described above. Each zip file in the repository is named after the corresponding figure. The figures can be reproduced using these data with the code in file `Results_PLOS_biol.R`.
+We have put all the data that underlies the figures that are published in the paper, including the SI, in a dedicated repository. These data were produced using the workflow described above. Each zip file in the repository is named after the corresponding figure. The figures can be reproduced using these data with the code in file `Results_PLOS_biol.R`.
 
 ## Empirical data
 Empirical data was also placed in the repository under name `empirical_data.zip`. Follow the code in file `empirical.R` to analyze the data and produce Figure 3 in the main text.
