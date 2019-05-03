@@ -41,7 +41,7 @@ The neutral scenarios are always counterpart to the immune selection scenario. T
 
 
 # 2. Make networks
-The sqlite of each run is used to create a temporal network (file `get_data_Midway.R` with option: `make_networks`, run via `get_data_Midway_plosbiol.sbatch`). A cutoff is then applied to the network. This cutoff was determined in a sensitivity analysis (see [in this wiki page](https://github.com/pascualgroup/Pf_temporal_networks/wiki/Selection-of-a-threshold-(cutoff)-for-edge-weights)).
+The sqlite of each run is used to create a temporal network (file `get_data_Midway.R` with option: `make_networks`, run via `get_data_Midway_plosbiol.sbatch`). A cutoff is then applied to the network. This cutoff was determined in a sensitivity analysis (see [[relevant wiki page|Selection of a threshold (cutoff) for edge weights]]).
 
 # 3. Run Infomap
 This is done in file `get_data_Midway_plosbiol.sbatch`. Infomap is run for every run of the ABM. Infomap is run with option `--rawdir`, forcing it to use the interlayer edges explicitly and not use teleportation to move between layers.
