@@ -9,5 +9,5 @@ This page describes what each file is used for
 |epidemiological_simulations_alleles.R |Simulate infections (Fig 4). Run via HPC |
 |functions.R |Collection of most functions used across all the analysis |
 |generalized_immunity_fitting_experiment.py <td rowspan=2> Files used to fit the curves of duration of infection for the generalized immunity neutral model  
-| generalized_immunity_fitting.py | 
+| generalized_immunity_fitting.py  
 |get_data_midway_plosbiol.sbatch| description |
