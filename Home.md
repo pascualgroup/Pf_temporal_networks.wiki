@@ -27,9 +27,12 @@ High diversity, selection scenario only
 ## Empirical data
 In this analysis we use a bio-informatic pipeline to cluster sequences into alleles. Details in the paper.
 
-# Data & Figures
+# Data
+
 ## Simulated data
-We have put all the data that underlies the figures that are published in the paper, including the SI, in a dedicated repository. These data were produced using the workflow described above. Each zip file in the repository is named after the corresponding figure. The figures can be reproduced using these data with the code in file `Results_PLOS_biol.R`.
+
+* All the parameter files used in the ABM are in file `ABM_parameter_files` in FIGSHARE.
+* We have put all the data that underlies the figures that are published in the paper, including the SI, in a dedicated repository FIGSHARE. These data were produced using the workflow described above. Each zip file in the repository is named after the corresponding figure. The figures can be reproduced using these data with the code in file `Results_PLOS_biol.R`.
 
 ## Empirical data
 Empirical data was also placed in the repository under name `empirical_data.zip`. Follow the code in file `empirical.R` to analyze the data and produce Figure 3 in the main text.
