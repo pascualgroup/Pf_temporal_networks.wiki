@@ -1,13 +1,13 @@
 This page describes what each file is used for
 
-|file | use|
-|-----|----------------------------|
+|file |use|
+|-|-|
 |build_parameter_files_plosbio.R |Build the parameter files used in the ABM|
 |Cutoff_pipeline_PLOS_biol_Midway.R |Analysis of cutoff values|
 |Cutoff_pipeline_PLOS_biol_Midway.sbatch | Run analysis of cutoff on the HPC|
 |empirical.R| Analysis of empirical data and comparison to simulated data|
 |epidemiological_simulations_alleles.R |Simulate infections (Fig 4). Run via HPC |
 |functions.R |Collection of most functions used across all the analysis |
-|generalized_immunity_fitting_experiment.py <td rowspan=2> Files used to fit the curves of duration of infection for the generalized immunity neutral model  |
+|generalized_immunity_fitting_experiment.py <td rowspan=2> Files used to fit the curves of duration of infection for the generalized immunity neutral model  
 | generalized_immunity_fitting.py | |
 |get_data_midway_plosbiol.sbatch| description |
