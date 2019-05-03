@@ -3,8 +3,8 @@ This page describes what each file is used for
 |File |Usage|
 |-|-|
 |build_parameter_files_plosbio.R |Build the parameter files used in the ABM|
-|Cutoff_pipeline_PLOS_biol_Midway.R |Analysis of cutoff values|
-|Cutoff_pipeline_PLOS_biol_Midway.sbatch | Run analysis of cutoff on the HPC|
+|Cutoff_pipeline_PLOS_biol_Midway.R<td rowspan=2>Analysis of cutoff values. sbatch calls R on the HPC.
+|Cutoff_pipeline_PLOS_biol_Midway.sbatch 
 |empirical.R| Analysis of empirical data and comparison to simulated data|
 |epidemiological_simulations_alleles.R |Simulate infections (Fig 4). Run via HPC |
 |functions.R |Collection of most functions used across all the analysis |
