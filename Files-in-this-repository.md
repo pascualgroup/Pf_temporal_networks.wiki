@@ -8,7 +8,7 @@ This page describes what each file is used for
 |empirical.R| Analysis of empirical data and comparison to simulated data|
 |epidemiological_simulations_alleles.R |Simulate infections (Fig 4). Run via HPC |
 |functions.R |Collection of most functions used across all the analysis |
-|generalized_immunity_fitting_experiment.py <td rowspan=2> Files used to fit the curves of duration of infection for the generalized immunity neutral model  
+|generalized_immunity_fitting_experiment.py <td rowspan=2 colspan=1> Files used to fit the curves of duration of infection for the generalized immunity neutral model  
 | generalized_immunity_fitting.py  
 |get_data_Midway.R<td rowspan=2>Analyze the ABM output, including running Infomap.
 get_data_midway_plosbiol.sbatch|  |
