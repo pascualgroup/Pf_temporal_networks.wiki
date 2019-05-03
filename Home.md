@@ -8,6 +8,8 @@ The analysis is perfectly reproducible, yet it is rather complex, with multiple 
 
 **In any file that you use, please make sure to change the working folders, as well as the folders that hold the result files. Note that it is also necessary to change folders in the function `get_data` in file `functions.R`**
 
+All the necessary files are in this repository (see [[Files in this repository|Files in this repository]]).
+
 Start by reading the [[General workflow pipeline|General workflow pipeline]]. Then you can read about each of the phases of the analysis, which are performed in the following order:
 
 ## Benchmark scenarios
