@@ -10,7 +10,7 @@ Experiments are organized in 4 levels:
 3. **Experiment (exp)**: Experiments are variations on the parameter space. By definition '000' denotes the basic parameter space that is used to reach a steady-state and create a checkpoint. '001' is control. It has the *exact same parameters* as '000'. It loads the checkpoint created by 000 and continues the simulation. Any other number (e.g., 002) denotes a variation from 000 and 001. Here, this is used to implement an IRS intervention.
 4. **Runs**: Each combination of parameter space, scenario and experiment can be run multiple times. Importantly, the seed for the random number (`RANDOM_SEED` parameter) is consistent across all experiments for a given run in a given parameter space. For example, within parameter space PS03, any run *r* of experiments E000, E001, E002,... will have the same value for `RANDOM_SEED`. I did this because E001 (control), should be an exact continuation of E000 (checkpoint).
 
-The design of the experiments (table with parameters) can be found [here](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing). Here is an extract example:
+The design of the experiments (table with parameters) can be found in file `PLOS_Biol_design.csv` . Here is an extract example:
 
 |PS |exp|scenario| N_GENES_INITIAL | BITING_RATE_MEAN | N_LOCI | N_ALLELES_INITIAL|
 |---|---|--------|-----------------|-----------------|--------|-------------------|
