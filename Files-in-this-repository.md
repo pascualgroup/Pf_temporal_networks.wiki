@@ -21,4 +21,7 @@ get_data_midway_plosbiol.sbatch|  |
 |PLOS_Biol_design.csv|experimental design. Extracted from [here](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing).|
 |Results_PLOS_biol.R|Parse output to create figures and analyze data.|
 |Results_wrapper_Midway_plosbiol.R<td rowspan=2>Auxiliary files to obtain results from the HPC
-|Results_wrapper_Midway_plosbiol.sbatch
+|Results_wrapper_Midway_plosbiol.sbatch||
+|usearch10.0.240_i86linux32|We use usearch for bioinformatics like clustering the var sequences to alleles.|
+|White2011_mosquito_model_PLOS.nb|Implementation of the mosquito model by White et al. 2011 to produce the values for mosquito numbers for seasonality and the intervention we use in the ABM.
+
