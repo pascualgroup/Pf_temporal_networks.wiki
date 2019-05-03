@@ -12,3 +12,6 @@ This page describes what each file is used for
 | generalized_immunity_fitting.py  
 |get_data_Midway.R<td rowspan=2>Analyze the ABM output, including running Infomap.
 get_data_midway_plosbiol.sbatch|  |
+|Infomap.zip |The version of [Infomap](http://www.mapequation.org/) we used here.|
+|IRS_Ghana.csv||
+|job_file_ref.sbatch|A template to create sbatch files to run the ABM. called by function `generate_files` in `functions.R`|
