@@ -2,7 +2,7 @@ This describes the general workflow for an analysis that starts with an agent-ba
 
 Most of the `R` functions are concentrated in `functions.R`.
 
-# How data are organized
+# Experimental design
 Experiments are organized in 4 levels:
 
 1. **Parameter space (PS)**: This is the set of parameters such as biting rates, interventions, etc that define a malaria transmission regime.
@@ -10,9 +10,7 @@ Experiments are organized in 4 levels:
 3. **Experiment (exp)**: Experiments are variations on the parameter space. By definition '000' denotes the basic parameter space that is used to reach a steady-state and create a checkpoint. '001' is control. It has the *exact same parameters* as '000'. It loads the checkpoint created by 000 and continues the simulation. Any other number (e.g., 002) denotes a variation from 000 and 001. Here, this is used to implement an IRS intervention.
 4. **Runs**: Each combination of parameter space, scenario and experiment can be run multiple times. Importantly, the seed for the random number (`RANDOM_SEED` parameter) is consistent across all experiments for a given run in a given parameter space. For example, within parameter space PS03, any run *r* of experiments E000, E001, E002,... will have the same value for `RANDOM_SEED`. I did this because E001 (control), should be an exact continuation of E000 (checkpoint).
 
-
-# 1. Run ABM
-The design of the experiments (table with parameters) can be found [here](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing). See [main readme file](https://github.com/shainova/malaria_interventions) to understand how simulations are managed. Here is an extract example:
+The design of the experiments (table with parameters) can be found [here](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing). Here is an extract example:
 
 |PS |exp|scenario| N_GENES_INITIAL | BITING_RATE_MEAN | N_LOCI | N_ALLELES_INITIAL|
 |---|---|--------|-----------------|-----------------|--------|-------------------|
@@ -20,7 +18,8 @@ The design of the experiments (table with parameters) can be found [here](https:
 |05 |001|S       |   1200          |      0.2        |   2    | 120               |  
 |06 |001|S       |  12000          |      0.5        |   2    | 1200              |
 
-Code to create the `py` and `sbatch` files for each combination of PS,exp and scenario  is in `build_parameter_files_plosbio.R`. Each run of the ABM produces a sqlite file.
+# 1. Run ABM
+Code for the ABM is [here](https://github.com/pascualgroup/varmodel2). Code to create the `py` and `sbatch` files for each combination of PS,exp and scenario  is in `build_parameter_files_plosbio.R`. Each run of the ABM produces a sqlite file.
 
 ## File names
 **Parameter file names** are denoted as: `PSxxx_y_Ezzz_Rw.py`, where *xxx* is the id of the parameter space, *y* is the scenario ('S', 'N', or 'G'), *zzz* is the id of the experiment and *w* is the id of the run. Note that *w* does not have a leading 0 as it is an integer, while *xxx* and *zzz* can have, as they are strings.
