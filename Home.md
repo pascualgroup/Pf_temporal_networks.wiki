@@ -4,7 +4,7 @@ This GitHub repository accompanies the publication _Pilosof S, He Q, Tiedje KE, 
 # Analysis
 The analysis is perfectly reproducible, yet it is rather complex, with multiple steps that depend on each other. It is performed mainly using High Performance Computing, also known as "cluster" because it is computationally intensive. We ran ours on University of Chicago's RCC Midway. There is no way to do all of it on a local machine. Some adjustments for the specific local machine and HPC system will be necessary.
 
-**In any file that you use, please make sure to change the working folders, as well as the folders that hold the result files.**
+**In any file that you use, please make sure to change the working folders, as well as the folders that hold the result files. Note that it is also necessary to change folders in the function `get_data` in file `functions.R`**
 
 Start by reading the [[General workflow pipeline|General workflow pipeline]]. Then you can read about each of the phases of the analysis, which are performed in the following order:
 
