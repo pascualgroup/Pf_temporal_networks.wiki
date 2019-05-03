@@ -22,5 +22,9 @@ High diversity, selection
 
 ## Empirical data
 
-# Data, Results & Figures
-We have put all the data that underlies the figures that are published in the paper and in the supplementary info in a dedicated repository. These data were produced using the workflow described above. The figures for the simulated data in the main text and the SI can be reproduced using these data in file `Results_PLOS_biol.R`. The figure for the empirical data (Fig. 3) can be reproduced with file `empirical.R`.
+# Data & Figures
+## Simulated data
+We have put all the data that underlies the figures that are published in the paper and in the SI in a dedicated repository. These data were produced using the workflow described above. Each zip file in the repository is named after the corresponding figure. The figures can be reproduced using these data with the code in file `Results_PLOS_biol.R`.
+
+## Empirical data
+Empirical data was also placed in the repository under name `empirical_data.zip`. Follow the code in file `empirical.R` to analyze the data and produce Figure 3 in the main text.
