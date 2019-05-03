@@ -1,6 +1,6 @@
-This describes the general workflow for an analysis that starts with an agent-based simulation. This workflow is repeated in different ways for different aspects of the study (e.g., cutoff, comparison to empirical data). These are mentioned in specific pages of the Wiki. Note that the analysis is complex, with multiple steps that depend on each other. It is mostly performed using HPC because it is computationally intensive. It is reproducible, though some adjustments for the local machine and HPC system one is using will be necessary.
+This describes the general workflow for an analysis that starts with an agent-based simulation. This workflow is repeated in different ways for different aspects of the study (e.g., cutoff, comparison to empirical data). These are mentioned in specific pages of the Wiki.
 
-All the `R` functions are concentrated in `functions.R`.
+Most of the `R` functions are concentrated in `functions.R`.
 
 # How data are organized
 Experiments are organized in 4 levels:
