@@ -16,3 +16,9 @@ get_data_midway_plosbiol.sbatch|  |
 |IRS_Ghana.csv||
 |job_file_ref.sbatch|A template to create sbatch files to run the ABM. called by function `generate_files` in `functions.R`|
 |mosquito_population_plosbiol_4.csv|Daily values for biting rate to use in seasonal scenarios. Produced with `White2011_mosquito_model_PLOS.nb`|
+|parameter_file_ref.py|A template file to create parameter files for the ABM. Called by several functions in `functions.R`|
+|PLOS_Biol_design_col_types.csv|Types of variables. Used to import the experimental design. It is the first sheet in [this file](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing).|
+|PLOS_Biol_design.csv|experimental design. Extracted from [here](https://docs.google.com/spreadsheets/d/1OgWI-aBrAkT7gW2lbIBxsgRdyWgYO-9mNV6n3dtclTg/edit?usp=sharing).|
+|Results_PLOS_biol.R|Parse output to create figures and analyze data.|
+|Results_wrapper_Midway_plosbiol.R<td rowspan=2>Auxiliary files to obtain results from the HPC
+|Results_wrapper_Midway_plosbiol.sbatch
